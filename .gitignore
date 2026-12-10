@@ -1,0 +1,24 @@
+# Compiled binaries & object files
+*.out
+*.exe
+*.o
+*.obj
+*.bin
+a.out
+build/
+
+# IDE / Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Judge temporary outputs
+failed_test.in
+expected.out
+actual.out
